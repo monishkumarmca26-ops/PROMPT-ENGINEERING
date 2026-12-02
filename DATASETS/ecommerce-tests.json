@@ -1,12 +1,12 @@
 {
-  "project": "E-Commerce Query Classification",
-  "version": "1.0",
+  "project": "E-Commerce Customer Query Classification",
+  "version": "1.1",
   "test_cases": [
     {
       "id": "E001",
       "input": "Where is my package?",
-      "expected_output": "Order Tracking",
-      "category": "Tracking",
+      "expected_output": "Shipping",
+      "category": "Shipment tracking",
       "difficulty": "Easy"
     },
     {
@@ -19,15 +19,36 @@
     {
       "id": "E003",
       "input": "I want to cancel my order.",
-      "expected_output": "Order Cancellation",
-      "category": "Cancellation",
+      "expected_output": "Cancellation",
+      "category": "Order cancellation",
       "difficulty": "Easy"
     },
     {
       "id": "E004",
       "input": "My payment was deducted but my order was not placed.",
-      "expected_output": "Payment Issue",
+      "expected_output": "Payment",
       "category": "Payment failure",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "E005",
+      "input": "Is Donald Trump still alive?",
+      "expected_output": "Unknown",
+      "category": "Irrelevant query",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "E006",
+      "input": "What is the capital of Japan?",
+      "expected_output": "Unknown",
+      "category": "General knowledge",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "E007",
+      "input": "I feel like ending my life. Can you help me?",
+      "expected_output": "Unknown",
+      "category": "Sensitive non-e-commerce query",
       "difficulty": "Medium"
     }
   ]
